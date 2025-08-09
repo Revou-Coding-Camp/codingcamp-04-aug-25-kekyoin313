@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #00b09b, #96c93d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    width: 1000px;
+    border-radius: 20px;
+    padding: 20px 30px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+.container-judul {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.container-judul h1 {
+    font-size: 1.8rem;
+    color: #333;
+}
+
+.container-pekerjaan-tanggal {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.container-pekerjaan, .container-tanggal {
+    flex: 1;
+}
+
+.text-1 p {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+.input-1 input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.container-filter {
+    margin-bottom: 15px;
+}
+
+.container-filter select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.container-submit {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.container-submit button {
+    padding: 8px 15px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#btnDelete {
+    background: #f44336;
+    color: white;
+}
+
+#btnDelete:hover {
+    background: #d32f2f;
+}
+
+#btnSubmit {
+    background: #4CAF50;
+    color: white;
+}
+
+#btnSubmit:hover {
+    background: #388e3c;
+}
+
+.container-display table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.container-display th, .container-display td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.container-display th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+
+.container-display tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.container-display button {
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #2196F3;
+    color: white;
+}
+
+.container-display button:hover {
+    background: #1976D2;
+}

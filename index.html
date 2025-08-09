@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RevoU Mini Project</title>
+</head>
+<body>
+    <div class="container">
+        <div class="container-judul">
+            <h1>Apa yang mau anda lakukan?</h1>
+        </div>
+        <div class="container-pekerjaan-tanggal">
+            <div class="container-pekerjaan">
+                <div class="text-1">
+                    <p>Pekerjaan</p>
+                </div>
+                <div class="input-1">
+                    <input type="text" placeholder="Contoh : Membeli Baju" id="pekerjaanInput">
+                </div>            
+            </div>
+            <div class="container-tanggal">
+                <div class="text-1">
+                    <p>Tanggal</p>
+                </div>
+                <div class="input-1">
+                    <input type="date" id="tanggalInput">
+                </div>
+            </div>
+        </div>
+        <div>
+            <div class="container-filter">
+                <select id="filterStatus", onchange="applyFilter()">
+                    <option value="">Semua</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Selesai">Selesai</option>
+                </select>
+            </div>
+            <div class="container-submit">
+                <button onclick="deleteTask()" id="btnDelete">Delete All</button>
+                <button onclick="addTask()" id="btnSubmit">Submit</button>
+            </div>
+        </div>
+        <div class="container-display">
+            <table id="tableDisplay">
+                <thead>
+                    <th>Pekerjaan</th>
+                    <th>Tanggal</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
